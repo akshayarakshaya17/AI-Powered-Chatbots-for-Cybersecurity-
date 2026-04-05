@@ -174,10 +174,3 @@ If anyone with the know-how of training text generation models can help improve 
 
 The Github version of the dataset is for the OpenAI training and the other is for Llama2-7b from meta. The AIM of the dataset is to try and possibly generate an AI model capable enough to better work with CVE data. If you feel the dataset is lacking then feel free to modify and share your views.
 
-## Contact
-
-For any questions, feedback, or inquiries related to HackBot, feel free to contact the project maintainer:
-
-- Email: morpheuslord@protonmail.com
-- Twitter: [@morpheuslord2](https://twitter.com/morpheuslord2)
-- LinkedIn: [ChiranjeeviG](https://www.linkedin.com/in/chiranjeevi-g-naidu/)
